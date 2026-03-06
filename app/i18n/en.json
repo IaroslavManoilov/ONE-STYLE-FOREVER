@@ -1,0 +1,105 @@
+{
+    "brand":  "ONE_STYLE FOREVER",
+    "nav":  {
+                "home":  "Home",
+                "catalog":  "Catalog",
+                "contacts":  "Contacts",
+                "cart":  "Cart",
+                "about":  "About"
+            },
+    "hero":  {
+                 "badge":  "Moldova • Chișinău",
+                 "title":  "ONE_STYLE FOREVER",
+                 "subtitle":  "Clothes, accessories, gadgets and more. Fast replies, careful packaging, always in touch.",
+                 "ctaCatalog":  "Catalog",
+                 "ctaContacts":  "Contacts"
+             },
+    "sections":  {
+                     "popular":  "Popular items",
+                     "why":  "Why choose us",
+                     "whyText":  "We curate trend items and help you pick what fits you best. Fast replies, careful packaging, always in touch.",
+                     "why1Title":  "Fast reply",
+                     "why1Text":  "Telegram / WhatsApp — quick response.",
+                     "why2Title":  "Packaging",
+                     "why2Text":  "Careful packaging and checks.",
+                     "why3Title":  "Selection",
+                     "why3Text":  "Clothes, accessories and gadgets."
+                 },
+    "catalog":  {
+                    "title":  "Catalog",
+                    "subtitle":  "Pick a category and add to cart — we will help with the order.",
+                    "search":  "Search…",
+                    "all":  "All",
+                    "clothes":  "Clothing",
+                    "accessories":  "Accessories",
+                    "gadgets":  "Gadgets"
+                },
+    "product":  {
+                    "from":  "from",
+                    "add":  "Add",
+                    "added":  "Added"
+                },
+    "contacts":  {
+                     "title":  "Contacts",
+                     "subtitle":  "Message us — we reply fast.",
+                     "locationLabel":  "Location",
+                     "location":  "Moldova, Chișinău",
+                     "messengers":  "Telegram / WhatsApp",
+                     "formTitle":  "Contact us",
+                     "name":  "Name",
+                     "email":  "E-mail",
+                     "message":  "Message",
+                     "send":  "Send",
+                     "sentTitle":  "Thanks!",
+                     "sentText":  "Message sent. We’ll get back to you soon."
+                 },
+    "cart":  {
+                 "title":  "Cart",
+                 "items":  "Items",
+                 "clear":  "Clear",
+                 "emptyTitle":  "Your cart is empty",
+                 "emptyText":  "Add items from the catalog.",
+                 "goCatalog":  "Go to catalog",
+                 "totalTitle":  "Total",
+                 "payable":  "To pay",
+                 "checkout":  "Checkout (demo)",
+                 "note":  "No payments/backend yet — we’ll add later.",
+                 "sum":  "Sum",
+                 "remove":  "Remove",
+                 "perItem":  "MDL / item"
+             },
+    "form":  {
+                 "errName":  "Enter your name",
+                 "errEmail":  "Enter a valid e-mail",
+                 "errMessage":  "Enter your message"
+             },
+    "footer":  {
+                   "rights":  "© ONE_STYLE FOREVER. All rights reserved."
+               },
+    "about":  {
+                  "badge":  "ONE_STYLE FOREVER",
+                  "title":  "About the company",
+                  "intro":  "ONE_STYLE FOREVER is a shop that helps people feel confident, comfortable, and at ease every day. We curate essentials: clothing, accessories, and useful everyday items. Our goal is to make shopping simple, clear, and enjoyable.",
+                  "ctaCatalog":  "Go to catalog",
+                  "ctaContacts":  "Contact us",
+                  "cards":  {
+                                "c1Title":  "Comfort \u0026 style",
+                                "c1Text":  "We pick items that truly fit and feel good to wear and use.",
+                                "c2Title":  "Everyday essentials",
+                                "c2Text":  "We sell what people actually need — no clutter, only useful things.",
+                                "c3Title":  "Fast support",
+                                "c3Text":  "Need help? Message us and we’ll guide you."
+                            },
+                  "founder":  {
+                                  "title":  "Founder",
+                                  "name":  "Yaroslav Manoilov",
+                                  "story":  "ONE_STYLE FOREVER was founded by Yaroslav Manoilov. It’s a journey built through hard work: there were wins and setbacks, mistakes and lessons — but everything was achieved independently. Today the brand’s mission is to offer a convenient shop with an honest approach, beautiful products, and real care for customers."
+                              },
+                  "contactBox":  {
+                                     "title":  "How to reach us",
+                                     "text":  "Go to the Contacts page — we reply quickly and help you choose.",
+                                     "button":  "Open contacts"
+                                 },
+                  "note":  "We keep improving the shop: adding new products, refreshing selections, and making the experience smoother."
+              }
+}

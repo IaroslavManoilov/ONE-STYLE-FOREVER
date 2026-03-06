@@ -1,0 +1,53 @@
+/* Tailwind v4 */
+@import "tailwindcss";
+@reference "tailwindcss";
+
+/* Base */
+html, body { height: 100%; }
+body { @apply bg-slate-50 text-slate-900; }
+
+/* Layout */
+.container-page{
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1440px;     /* wider on desktop */
+  padding-left: 18px;
+  padding-right: 18px;
+}
+
+/* a bit more padding on big screens */
+@media (min-width: 1024px){
+  .container-page{ padding-left: 28px; padding-right: 28px; }
+}
+/* soft shadow without @apply */
+:root { --shadow-soft: 0 10px 30px rgba(15, 23, 42, 0.08); }
+
+/* Cards */
+.card { @apply rounded-3xl bg-white ring-1 ring-slate-200; box-shadow: var(--shadow-soft); }
+.card-soft { @apply rounded-3xl bg-slate-50 ring-1 ring-slate-200; }
+
+/* Chips */
+.chip { @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-semibold ring-1 ring-slate-200 bg-white; }
+.chip-green { @apply bg-emerald-50 text-emerald-800 ring-emerald-200; }
+
+/* Buttons (no base .btn class to avoid @apply btn) */
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold
+         bg-emerald-700 text-white hover:bg-emerald-800 transition active:scale-[0.99];
+  box-shadow: var(--shadow-soft);
+}
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold
+         bg-white ring-1 ring-slate-200 hover:bg-slate-50 transition active:scale-[0.99];
+}
+.btn-icon {
+  @apply inline-flex items-center justify-center h-10 w-10 rounded-xl
+         bg-white ring-1 ring-slate-200 hover:bg-slate-50 transition;
+}
+
+/* Badge */
+.badge { @apply absolute -top-2 -right-2 min-w-5 h-5 px-1 rounded-full bg-emerald-700 text-white text-[11px] font-bold grid place-items-center ring-2 ring-white; }
+
+/* Focus */
+*:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(16,185,129,.35); border-radius: 12px; }

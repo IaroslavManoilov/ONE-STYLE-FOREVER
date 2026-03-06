@@ -1,0 +1,105 @@
+{
+    "brand":  "ONE_STYLE FOREVER",
+    "nav":  {
+                "home":  "Acasă",
+                "catalog":  "Catalog",
+                "contacts":  "Contacte",
+                "cart":  "Coș",
+                "about":  "Despre noi"
+            },
+    "hero":  {
+                 "badge":  "Moldova • Chișinău",
+                 "title":  "ONE_STYLE FOREVER",
+                 "subtitle":  "Haine, accesorii, gadgeturi și multe altele. Răspuns rapid, ambalare atentă, mereu la dispoziție.",
+                 "ctaCatalog":  "Catalog",
+                 "ctaContacts":  "Contacte"
+             },
+    "sections":  {
+                     "popular":  "Produse populare",
+                     "why":  "De ce ne alegi",
+                     "whyText":  "Selectăm produse actuale și te ajutăm să alegi ce ți se potrivește. Răspuns rapid, ambalare atentă, mereu la dispoziție.",
+                     "why1Title":  "Răspuns rapid",
+                     "why1Text":  "Telegram / WhatsApp — răspundem repede.",
+                     "why2Title":  "Ambalare",
+                     "why2Text":  "Ambalare atentă și verificare.",
+                     "why3Title":  "Selecție",
+                     "why3Text":  "Haine, accesorii și gadgeturi."
+                 },
+    "catalog":  {
+                    "title":  "Catalog",
+                    "subtitle":  "Alege categoria și adaugă în coș — te ajutăm cu comanda.",
+                    "search":  "Căutare…",
+                    "all":  "Toate",
+                    "clothes":  "Haine",
+                    "accessories":  "Accesorii",
+                    "gadgets":  "Gadgeturi"
+                },
+    "product":  {
+                    "from":  "de la",
+                    "add":  "Adaugă",
+                    "added":  "Adăugat"
+                },
+    "contacts":  {
+                     "title":  "Contacte",
+                     "subtitle":  "Scrie-ne — răspundem rapid.",
+                     "locationLabel":  "Locație",
+                     "location":  "Moldova, Chișinău",
+                     "messengers":  "Telegram / WhatsApp",
+                     "formTitle":  "Contactează-ne",
+                     "name":  "Nume",
+                     "email":  "E-mail",
+                     "message":  "Mesaj",
+                     "send":  "Trimite",
+                     "sentTitle":  "Mulțumim!",
+                     "sentText":  "Mesaj trimis. Revenim în curând."
+                 },
+    "cart":  {
+                 "title":  "Coș",
+                 "items":  "Produse",
+                 "clear":  "Golește",
+                 "emptyTitle":  "Coșul este gol",
+                 "emptyText":  "Adaugă produse din catalog.",
+                 "goCatalog":  "Mergi la catalog",
+                 "totalTitle":  "Total",
+                 "payable":  "De plată",
+                 "checkout":  "Finalizează (demo)",
+                 "note":  "Fără plată/backend acum — adăugăm mai târziu.",
+                 "sum":  "Sumă",
+                 "remove":  "Șterge",
+                 "perItem":  "MDL / buc"
+             },
+    "form":  {
+                 "errName":  "Introdu numele",
+                 "errEmail":  "Introdu un e-mail valid",
+                 "errMessage":  "Introdu mesajul"
+             },
+    "about":  {
+                  "badge":  "ONE_STYLE FOREVER",
+                  "title":  "Despre companie",
+                  "intro":  "ONE_STYLE FOREVER este un magazin care îi ajută pe oameni să se simtă încrezători, confortabili și în largul lor zi de zi. Selectăm lucrurile esențiale: haine, accesorii și produse utile pentru viață. Scopul nostru este ca fiecare achiziție să fie simplă, clară și plăcută.",
+                  "ctaCatalog":  "Mergi la catalog",
+                  "ctaContacts":  "Contactează-ne",
+                  "cards":  {
+                                "c1Title":  "Confort și stil",
+                                "c1Text":  "Alegem produse care chiar se potrivesc și aduc plăcere.",
+                                "c2Title":  "Esențial pentru viață",
+                                "c2Text":  "Vindem lucrurile necesare — fără exces, doar ce ajută zilnic.",
+                                "c3Title":  "Răspuns rapid",
+                                "c3Text":  "Dacă ai nevoie de ajutor — scrie-ne și îți recomandăm."
+                            },
+                  "founder":  {
+                                  "title":  "Fondator",
+                                  "name":  "Iaroslav Manoilov",
+                                  "story":  "Compania ONE_STYLE FOREVER a fost creată de Iaroslav Manoilov. Este un drum prin muncă: au existat reușite și căderi, greșeli și experiență — însă totul a fost obținut prin propriile forțe. Astăzi, scopul brandului este să ofere oamenilor un magazin comod, cu o abordare corectă, produse frumoase și grijă față de client."
+                              },
+                  "contactBox":  {
+                                     "title":  "Cum ne contactezi",
+                                     "text":  "Scrie-ne în secțiunea «Contacte» — răspundem rapid și te ajutăm să alegi.",
+                                     "button":  "Deschide Contacte"
+                                 },
+                  "note":  "Îmbunătățim constant magazinul: adăugăm produse noi, actualizăm selecțiile și facem serviciul mai comod."
+              },
+    "footer":  {
+                   "rights":  "© ONE_STYLE FOREVER. Toate drepturile rezervate."
+               }
+}
